@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Navin 👋
 
-<!--
-**navinrtnk/navinrtnk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full-Stack Software Engineer with 10+ years of experience building enterprise applications using C#, .NET, Java, Python, SQL, JavaScript, Vue.js, and Blazor.
 
-Here are some ideas to get you started:
+I've developed software across aerospace, healthcare, finance, government, and insurance industries, with a strong focus on building reliable, maintainable applications and solving complex technical problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Recently I've become especially interested in AI engineering, prompt engineering, and evaluating AI-generated code. I enjoy learning new technologies and finding practical ways to apply AI to real-world software development.
+
+## Tech Stack
+
+- C#
+- .NET
+- Java
+- Python
+- SQL Server
+- JavaScript
+- Vue.js
+- Blazor
+- REST APIs
+- Git
+- Azure DevOps
+
+Thanks for stopping by!
