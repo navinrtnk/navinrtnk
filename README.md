@@ -20,5 +20,6 @@ Recently I've become especially interested in AI engineering, prompt engineering
 - REST APIs
 - Git
 - Azure DevOps
+- Jira
 
 Thanks for stopping by!
