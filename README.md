@@ -11,11 +11,12 @@ Recently I've become especially interested in AI engineering, prompt engineering
 - C#
 - .NET
 - Java
-- Python
 - SQL Server
 - JavaScript
 - Vue.js
 - Blazor
+- React
+- Python
 - REST APIs
 - Git
 - Azure DevOps
