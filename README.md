@@ -1,12 +1,12 @@
 # Hi, I'm Navin 👋
 
-I'm an AI Software Engineer and Full-Stack Software Engineer with 10+ years of experience building enterprise applications using Python, C#, .NET, Java, SQL, JavaScript, and Vue.js.
+I'm an AI Software Engineer with 10+ years of experience building enterprise software and full-stack applications using Python, C#, .NET, Java, SQL, JavaScript, and Vue.js.
 
-Today my primary focus is AI engineering, building LLM-powered applications, AI agents, prompt engineering workflows, AI evaluation systems, and developer tooling while leveraging 10+ years of enterprise software engineering experience.
+Today my primary focus is AI engineering, building LLM-powered applications, AI agents, prompt engineering workflows, AI evaluation systems, and developer tooling.
 
-I've built production software across aerospace, healthcare, finance, government, and insurance, and I enjoy solving difficult engineering problems involving distributed systems, APIs, performance optimization, and AI-assisted development.
+I've built production software across aerospace, healthcare, finance, government, and insurance, and I enjoy solving difficult engineering problems involving distributed systems, APIs, performance optimization, and AI-assisted software development.
 
-Recent projects include AI agents, code review automation, prompt evaluation, REST APIs, and developer tooling built with Python and .NET.
+Recent open-source projects include AI agents, code review automation, prompt evaluation, REST APIs, and developer tooling built with Python and .NET.
 
 ---
 
