@@ -2,9 +2,11 @@
 
 I'm an AI Software Engineer and Full-Stack Software Engineer with 10+ years of experience building enterprise applications using Python, C#, .NET, Java, SQL, JavaScript, and Vue.js.
 
-Recently I've focused on AI engineering, developing LLM-powered applications, prompt engineering workflows, AI evaluation systems, code-generation tools, and automation that combines traditional software engineering with modern AI capabilities.
+Today my primary focus is AI engineering, building LLM-powered applications, AI agents, prompt engineering workflows, AI evaluation systems, and developer tooling while leveraging 10+ years of enterprise software engineering experience.
 
 I've built production software across aerospace, healthcare, finance, government, and insurance, and I enjoy solving difficult engineering problems involving distributed systems, APIs, performance optimization, and AI-assisted development.
+
+Recent projects include AI agents, code review automation, prompt evaluation, REST APIs, and developer tooling built with Python and .NET.
 
 ---
 
