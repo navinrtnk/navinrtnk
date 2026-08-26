@@ -8,6 +8,8 @@ I've built production software across aerospace, healthcare, finance, government
 
 Recent open-source projects include AI agents, code review automation, prompt evaluation, REST APIs, and developer tooling built with Python and .NET.
 
+I'm currently focused on building AI developer tools, agentic workflows, and production-ready software that combines modern LLMs with traditional engineering best practices.
+
 ---
 
 ## Areas of Interest
