@@ -1,59 +1,85 @@
-# Hi, I'm Navin 👋
+<h1 align="center">Navin Ratnayake</h1>
+<p align="center"><strong>AI Software Engineer · Full-Stack Engineering · AI Evaluation</strong><br />Building useful AI tools with a foundation in reliable software engineering.</p>
 
-I'm an AI Software Engineer with 10+ years of experience building enterprise software and full-stack applications using Python, C#, .NET, Java, SQL, JavaScript, and Vue.js.
+## 👋 About Me
 
-Today my primary focus is AI engineering, building LLM-powered applications, AI agents, prompt engineering workflows, AI evaluation systems, and developer tooling.
+I'm an **AI Software Engineer with 10+ years of experience** building enterprise and full-stack applications across aerospace, healthcare, finance, government, and insurance. My work spans distributed systems, APIs, architecture, and performance optimization.
 
-I've built production software across aerospace, healthcare, finance, government, and insurance, and I enjoy solving difficult engineering problems involving distributed systems, APIs, performance optimization, and AI-assisted software development.
+Today I build **LLM applications, AI agents, evaluation workflows, and developer tools**, combining modern AI capabilities with practical engineering discipline. My current specialist work also includes AI training, code review, challenging model reasoning, and interface evaluation.
 
-Recent open-source projects include AI agents, code review automation, prompt evaluation, REST APIs, and developer tooling built with Python and .NET.
+## 🧠 Current Specialist Work
 
-I'm currently focused on building AI developer tools, agentic workflows, and production-ready software that combines modern LLMs with traditional engineering best practices.
+<table>
+<tr>
+<td width="33%" valign="top">
 
----
+**🔍 AI Training & Code Review**
 
-## Areas of Interest
+Reviewing generated code for correctness, clarity, and maintainability; providing structured technical feedback to improve coding systems.
 
-- AI Engineering
-- LLM Applications
-- Prompt Engineering
-- AI Evaluation & Data Annotation
-- Agentic AI
-- Python Development
-- Full-Stack Engineering
-- Software Architecture
-- Performance Optimization
+</td>
+<td width="34%" valign="top">
 
----
+**🧩 Software Engineering & AI Stumping**
 
-## Tech Stack
+Developing challenging engineering tasks and edge cases that probe model reasoning, expose implementation gaps, and inform evaluation.
 
-### AI & Python
-- Python
-- Prompt Engineering
-- LLM Evaluation
-- AI Data Annotation
-- AI Agents
-- Model Evaluation
-- MCP (Model Context Protocol)
+</td>
+<td width="33%" valign="top">
 
-### Backend
-- C#
-- .NET
-- ASP.NET Core
-- REST APIs
-- SQL Server
+**🎨 UI Evaluation**
 
-### Frontend
-- Vue.js
-- React
-- Blazor
-- JavaScript
-- TypeScript
+Assessing interfaces for visual quality, usability, consistency, and interaction behavior through detailed comparative review.
 
-### Dev Tools
-- Git
-- Docker
-- Azure DevOps
-- GitHub Actions
-- Jira
+</td>
+</tr>
+</table>
+
+## 🚀 Featured Work
+
+<table>
+<tr>
+<td width="34%" valign="top">
+
+**[CodeForge Agent](https://github.com/navinrtnk/codeforge-agent)**
+
+Local AI engineering agent with codebase search, repository Q&A, Git inspection, bounded patching, and test-verified repair loops.
+
+`Python` `FastAPI` `SQLite` `LLMs`
+
+</td>
+<td width="33%" valign="top">
+
+**[Personal Expense Tracker](https://github.com/navinrtnk/personal-expense-tracker)**
+
+Responsive transaction dashboard with combined filters, input validation, browser persistence, and tested interaction flows.
+
+`React` `Vite` `Vitest` `CSS`
+
+</td>
+<td width="33%" valign="top">
+
+**[Code Review Assistant](https://github.com/navinrtnk/code-review-assistant)**
+
+Local C# analyzer using Roslyn for semantic inspection, configurable maintainability rules, and project-aware diagnostics.
+
+`C#` `.NET` `Roslyn` `CLI`
+
+</td>
+</tr>
+</table>
+
+Also building: [AI Prompt Evaluator](https://github.com/navinrtnk/ai-prompt-evaluator) · [TaskForge](https://github.com/navinrtnk/taskforge-api) · [JSON Validator CLI](https://github.com/navinrtnk/json-validator-cli)
+
+## 🛠️ Engineering Toolkit
+
+<p align="center">
+<img height="36" src="https://skillicons.dev/icons?i=py,cs,dotnet,java,js,ts,vue,react,docker,git,azure,githubactions&theme=light&perline=12" alt="Python, C#, .NET, Java, JavaScript, TypeScript, Vue, React, Docker, Git, Azure, GitHub Actions" />
+</p>
+
+| Area | Technologies & Focus |
+| :--- | :--- |
+| **AI & Evaluation** | LLM applications · AI agents · Prompt engineering · Model evaluation · Data annotation · MCP |
+| **Backend & Data** | Python · C# · .NET · ASP.NET Core · Java · REST APIs · SQL Server · SQLite |
+| **Frontend** | Vue.js · React · Blazor · JavaScript · TypeScript |
+| **Delivery & Tooling** | Git · Docker · Azure DevOps · GitHub Actions · Jira |
