@@ -1,5 +1,5 @@
 <h1 align="center">Navin Ratnayake</h1>
-<p align="center"><strong>Software Engineer · Full-Stack Engineering · AI Evaluation</strong><br />Building useful AI tools with a foundation in reliable software engineering.</p>
+<p align="center"><strong>Software Engineer · Full-Stack Engineering · AI Evaluation</strong><br />Building useful tools with a foundation in reliable software engineering.</p>
 
 ## 👋 About Me
 
